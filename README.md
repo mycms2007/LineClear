@@ -20,5 +20,5 @@ Unity로 개발, Google Play에 출시했습니다.
 - Google Play Console
 
 ## 링크
-- [Google Play 스토어](#)
-- [포트폴리오 영상](#)
+- [Google Play 스토어](https://play.google.com/store/apps/details?id=com.MSStudio.HwatuMatch)
+- [포트폴리오 영상](https://youtu.be/CkW1XxVckKE)
