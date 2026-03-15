@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 118db6ef57befb344955a21fbe66d7b9, type: 3}
+  m_Name: CardData_8yue
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: 8yue
+  monthId: 8
+  cardSprites:
+  - {fileID: 837422827234352900, guid: 007cea6c3ea8d084a878fbe2b0751d47, type: 3}
+  - {fileID: -4917771576219594198, guid: c894e88a884fcd546aa7c9ae95566b3f, type: 3}
+  - {fileID: 3235958595935576679, guid: 830302bbdb99a1c40894610d4637dbeb, type: 3}
+  - {fileID: 2457928368813932481, guid: 5770ab5162413684888a85d150f7fcb8, type: 3}
+  isBonus: 0
+  bonusType: 0
